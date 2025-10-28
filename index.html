@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <header class="navbar">
+    <h1 class="logo">MedCare Hospital</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#register">Register</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#dashboard">Dashboard</a>
+    </nav>
+  </header>
+
+  
+  <section id="home" class="home">
+    <div class="home-content">
+      <h2>Welcome to MedCare Hospital</h2>
+      <p>Delivering Quality Healthcare with Compassion and Technology.</p>
+      <button class="btn" onclick="scrollToSection('register')">Register Now</button>
+    </div>
+  </section>
+  
+  <section id="register" class="form-section">
+    <h2>Patient Registration</h2>
+    <form id="patientForm">
+      <input type="text" id="pname" placeholder="Full Name" required />
+      <input type="number" id="age" placeholder="Age" required />
+      <input type="text" id="disease" placeholder="Disease / Concern" required />
+      <select id="gender" required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+<option>Female</option>
+        <option>Other</option>
+      </select>
+      <input type="text" id="contact" placeholder="Contact Number" required />
+      <button type="submit" class="btn">Submit</button>
+    </form>
+    <p id="formMsg"></p>
+</section>
+
+  
+  <section id="doctors" class="doctor-section">
+    <h2>Our Specialists</h2>
+    <div class="doctor-grid">
+      <div class="doctor-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png" alt="">
+        <h3>Dr. Meera Sharma</h3>
+        <p>Cardiologist</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3774/3774303.png" alt="">
+        <h3>Dr. Rahul Verma</h3>
+        <p>Neurologist</p>
+      </div>
+      <div class="doctor-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3774/3774321.png" alt="">
+        <h3>Dr. Priya Kapoor</h3>
+        <p>Orthopedic Surgeon</p>
+      </div>
+    </div>
+</section>
+
+  
+  <section id="dashboard" class="dashboard">
+    <h2>Hospital Dashboard</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Total Patients</h3>
+        <p id="patientCount">0</p>
+      </div>
+      <div class="card">
+        <h3>Doctors Available</h3>
+        <p>3</p>
+      </div>
+      <div class="card">
+        <h3>Appointments Today</h3>
+        <p id="appCount">0</p>
+      </div>
+    </div>
+  </section>
+<footer>
+    <p>© 2025 MedCare Hospital | Designed by Team 5</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

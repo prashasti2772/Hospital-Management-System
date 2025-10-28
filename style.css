@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #f7e6ff, #ffffff);
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #b388eb;
+  color: white;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Home Section */
+.home {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #ede7f6;
+}
+.home-content h2 {
+  font-size: 2.5rem;
+  color: #5e35b1;
+}
+.home-content p {
+  font-size: 1.2rem;
+  margin: 10px 0 20px;
+}
+.btn {
+  background-color: #7e57c2;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.btn:hover {
+  background-color: #5e35b1;
+}
+
+/* Form Section */
+.form-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.form-section form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+input, select {
+  padding: 10px;
+  border: 1px solid #b388eb;
+  border-radius: 10px;
+}
+#formMsg {
+  margin-top: 10px;
+  color: #5e35b1;
+}
+
+/* Doctor Section */
+.doctor-section {
+  padding: 60px 20px;
+  background-color: #f3e5f5;
+  text-align: center;
+}
+.doctor-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.doctor-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  width: 200px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.doctor-card:hover {
+  transform: translateY(-5px);
+}
+.doctor-card img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+/* Dashboard */
+.dashboard {
+  padding: 60px 20px;
+  text-align: center;
+}
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  background-color: #d1c4e9;
+  border-radius: 15px;
+  padding: 20px;
+  width: 200px;
+  color: #4a148c;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  background-color: #b388eb;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}
